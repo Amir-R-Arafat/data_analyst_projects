@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual Environments
+venv/
+.venv/
+
+# Environment Variables
+.env
+
+# Large Datasets
+*.csv
+*.xlsx
+*.parquet
+
+# Temporary Files
+*.log
+.DS_Store
+Thumbs.db
