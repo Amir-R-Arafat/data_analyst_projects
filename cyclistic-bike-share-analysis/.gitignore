@@ -1,0 +1,19 @@
+# Ignore raw datasets
+Data/*.csv
+Data/*.xlsx
+Data/*.parquet
+
+# Keep the Data folder in GitHub
+!Data/.gitkeep
+!Data/README.md
+
+# Python temporary files
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+
+# Local course materials
+coursera_instruction/*.pdf
+
+# Local VS Code settings
+.vscode/
